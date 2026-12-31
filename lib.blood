@@ -1,0 +1,20 @@
+namespace blood_redis
+
+/// Restrict text-only application key components to an unambiguous ASCII alphabet.
+pub fn valid_key_part(part: str) -> bool {
+    if part.len() == 0 || part.len() > 128 { return false }
+    for i in 0..part.len() {
+        let b = part.byte(i)
+        if !((b >= 48 && b <= 57) || (b >= 65 && b <= 90) ||
+             (b >= 97 && b <= 122) || b == 45 || b == 95) { return false }
+    }
+    true
+}
+
+test "valid key components" {
+    assert valid_key_part("tenant_A-5")
+    assert !valid_key_part("tenant:other")
+    assert !valid_key_part("")
+    assert !valid_key_part("a/b")
+    assert !valid_key_part("a b")
+}
