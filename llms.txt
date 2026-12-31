@@ -1,0 +1,12 @@
+# blood-redis
+
+> Blood Redis ASCII key-component validation examples. Independent community local candidate, not released.
+
+## Reference
+- [README](README.md)
+- [Implementation](lib.blood)
+- [Agent skill](skills/blood-redis/SKILL.md)
+- [Security](SECURITY.md)
+
+## Scope
+No Redis transport or wire protocol; use upstream redis.
