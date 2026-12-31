@@ -1,10 +1,11 @@
 # blood-redis
 
-> Blood Redis ASCII key-component validation examples. Independent community local candidate, not released.
+> Blood Redis ASCII key-component validation examples. Independent experimental community project.
 
 ## Reference
 - [README](README.md)
 - [Implementation](lib.blood)
+- [Manifest](package.blood)
 - [Agent skill](skills/blood-redis/SKILL.md)
 - [Security](SECURITY.md)
 

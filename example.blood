@@ -1,0 +1,5 @@
+namespace blood_redis
+
+pub fn main() -> u8 {
+    if valid_key_part("tenant_A-5") && !valid_key_part("tenant:other") { 0 } else { 1 }
+}
